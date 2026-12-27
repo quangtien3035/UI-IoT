@@ -1,0 +1,21 @@
+<RCC>
+  <qresource prefix="/Icon">
+    <file>icon/airborne_particles.svg</file>
+    <file>icon/heating-svgrepo-com.svg</file>
+    <file>icon/fan-svgrepo-com (1).svg</file>
+    <file>icon/smart-gadget-smartlamp-svgrepo-com.svg</file>
+    <file>icon/smart-home-svgrepo-com.svg</file>
+    <file>icon/ai-mi-algorithm-svgrepo-com.svg</file>
+    <file>icon/analytics-chart-svgrepo-com.svg</file>
+    <file>icon/air-svgrepo-com.svg</file>
+    <file>icon/water-drop-4-svgrepo-com.svg</file>
+    <file>icon/water-droplet-svgrepo-com.svg</file>
+    <file>icon/thermometer-svgrepo-com.svg</file>
+    <file>icon/cloud-sun-svgrepo-com.svg</file>
+    <file>icon/cloud-internet-internet-of-things-svgrepo-com.svg</file>
+    <file>icon/light-mode-icon-svgrepo-com.svg</file>
+    <file>icon/light-bulb-svgrepo-com.svg</file>
+    <file>icon/fan-svgrepo-com.svg</file>
+    <file>icon/fan-line.svg</file>
+  </qresource>
+</RCC>
